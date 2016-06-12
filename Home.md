@@ -1,0 +1,2 @@
+# 词的表示
+我们将使用google的word2vec将word进行向量表示
